@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado — Arthur Assis</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .main {
+            position: relative;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+            padding: var(--sp-8) var(--sp-6);
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .main::before {
+            content: "";
+            position: absolute;
+            top: -25%;
+            left: 50%;
+            width: min(820px, 120vw);
+            aspect-ratio: 1;
+            transform: translateX(-50%);
+            background: radial-gradient(circle,
+                    rgba(147, 197, 253, 0.35) 0%,
+                    rgba(96, 165, 250, 0.12) 42%,
+                    transparent 70%);
+            pointer-events: none;
+        }
+
+        .card-obrigado {
+            position: relative;
+            max-width: 620px;
+            padding: clamp(var(--sp-8), 5vw, var(--sp-16));
+            border-radius: var(--r-xl);
+            border: 1px solid var(--borda_cads);
+            background: var(--cards);
+            box-shadow: var(--sh-lg);
+        }
+
+        .check {
+            display: grid;
+            place-items: center;
+            width: 72px;
+            height: 72px;
+            margin: 0 auto var(--sp-6);
+            border-radius: 50%;
+            background: var(--grad);
+            box-shadow: var(--sh-blue);
+        }
+
+        .check svg {
+            width: 34px;
+            height: 34px;
+            stroke: #fff;
+            stroke-width: 2.5;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .text {
+            font-size: clamp(1.6rem, 1.1rem + 2vw, 2.4rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: var(--sp-4);
+            background: var(--grad_txt);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .paragrafo {
+            color: var(--cor_txt_2);
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: var(--sp-8);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--sp-2);
+            padding: 0.85rem 1.8rem;
+            border-radius: var(--r-full);
+            background: var(--grad);
+            background-size: 180% 180%;
+            color: #fff;
+            font-size: 0.9rem;
+            font-weight: 700;
+            box-shadow: var(--sh-blue);
+            transition: transform var(--t), box-shadow var(--t), background-position var(--t-slow);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--sh-blue-lg);
+            background-position: 100% 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="main">
+        <div class="card-obrigado">
+            <div class="check" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                    <path d="M20 6 9 17l-5-5" />
+                </svg>
+            </div>
+            <h1 class="text">Mensagem enviada!</h1>
+            <p class="paragrafo">
+                Obrigado por entrar em contato. Recebi sua mensagem e retornarei
+                o mais breve possível.
+            </p>
+            <a href="index.html" class="btn">Voltar ao início</a>
+        </div>
+    </main>
+</body>
+
+</html>
